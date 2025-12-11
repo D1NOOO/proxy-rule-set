@@ -1,0 +1,14 @@
+# NAME: Apple-AI / Apple Intelligence
+# AUTHOR: Gemini Assistant
+# REPO: N/A
+# UPDATED: 2025-12-11 12:08:39
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 7
+DOMAIN,guzzoni.apple.com,Apple-AI
+DOMAIN-SUFFIX,smoot.apple.com,Apple-AI
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,Apple-AI
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,Apple-AI
+DOMAIN-SUFFIX,cp4.cloudflare.com,Apple-AI
+DOMAIN-SUFFIX,apple-relay.apple.com,Apple-AI
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,Apple-AI
